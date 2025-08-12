@@ -9,11 +9,6 @@ A secure, scalable, and developer-friendly USDC Wallet-as-a-Service platform wit
 - Developer-friendly: REST and WebSocket APIs with detailed documentation.
 - Scalable infrastructure: Handle thousands of transactions per second.
 
-## Getting Started
-
-### 1. Sign up
-Create an account at [Mutua.One](https://mutua.one) and get your API credentials.
-
-### 2. Install SDK
+### Install SDK
 `bash
 npm install usdc-wallet-sdk
