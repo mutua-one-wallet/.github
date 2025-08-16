@@ -2,6 +2,7 @@
 
 A complete **autocustodial USDC wallet solution** built for the Base network with **white-labeling capabilities** and **Wallet-as-a-Service (WaaS) APIs**. This enterprise-grade platform allows businesses to offer branded wallet services while maintaining full custody control for end users.
 
+[![Built with v0](https://img.shields.io/badge/Built%20with-v0-000000?style=flat&logo=vercel)](https://v0.dev)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Node.js](https://img.shields.io/badge/node.js-18+-green.svg)
 ![Flutter](https://img.shields.io/badge/flutter-3.10+-blue.svg)
